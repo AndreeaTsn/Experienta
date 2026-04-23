@@ -1,0 +1,73 @@
+* {
+    box-sizing: border-box;
+}
+
+.main-container {
+    border: 2px solid red;
+    width: 90vw;
+    background-color: black;
+    display: grid;
+    grid-template-columns: 1fr ;
+    grid-template-areas: "container1"
+        " container2"
+        " container3"
+    ;
+}
+
+.experience-item-container1 {
+    border: 2px solid green;
+    grid-area: container1;
+}
+
+.experience-item-container2 {
+    border: 2px solid green;
+    grid-area: container2;
+}
+
+.expericen-item-container3 {
+    border: 2px solid green;
+    grid-area: container3;
+
+}
+
+.article-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "data functie"
+        "data locatia"
+        "data text";
+}
+
+.data {
+    grid-area: data;
+}
+
+.functie {
+    grid-area: functie;
+    color: white;
+}
+
+.locatia {
+    grid-area: locatia;
+    color: orange;
+}
+
+.text {
+    grid-area: text;
+}
+.titlu{color: white;}
+.experienta{color: grey;text-transform: uppercase;}
+
+
+
+@media (min-width:720px) {
+    .main-container {
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "container1 container2"
+            "container1 container3"
+            "container1 container3"
+        ;
+    }
+}
